@@ -1,4 +1,6 @@
-hey, i'm aero. i make discord bots, backend stuff and ai tools, and i mess around with cybersecurity. currently working on [ScarlettMac-Native](https://github.com/AeroUp/scarlettmac-native).
+hey, i’m aero. i’m into reverse engineering, backend systems, and ai.
+
+currently working on [ScarlettMac-Native](https://github.com/AeroUp/scarlettmac-native).
 
 discord: `@aerotechy.`
 
