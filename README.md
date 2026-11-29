@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="aero: backend · discord bots · ai tools" width="100%">
-</p>
-
 hey, i'm aero. i make discord bots, backend stuff and ai tools. currently working on <!-- recent -->[visor](https://github.com/AeroUp/Visor) + [tag-team](https://github.com/AeroUp/Tag-Team)<!-- /recent -->.
 
 discord: `@aerotechyy`
