@@ -4,7 +4,7 @@ discord: `@aerotechy.`
 
 **stack**
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,rust,lua,git,linux,bash,kali,wireshark&theme=dark" alt="python, javascript, typescript, node.js, rust, lua, git, linux, bash, kali linux, wireshark" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,rust,lua,git,linux,bash&theme=dark" alt="python, javascript, typescript, node.js, rust, lua, git, linux, bash" />
 
 **projects**
 
